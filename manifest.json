@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "SnapSpec — Visual CSS, Tailwind & AI Prompt Inspector",
+  "short_name": "SnapSpec",
+  "version": "1.0.0",
+  "description": "Inspect CSS, measure pixel spacing, check WCAG contrast, extract design tokens & export AI-ready Tailwind specs for Cursor, Claude & v0.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "SnapSpec — Toggle Visual Inspector (Alt+S)",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "background": {
+    "service_worker": "dist/background.bundle.js"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.gumroad.com/*",
+    "https://api.creem.io/*",
+    "https://api.lemonsqueezy.com/*"
+  ],
+  "commands": {
+    "toggle-inspector": {
+      "suggested_key": {
+        "default": "Alt+S",
+        "mac": "Alt+S"
+      },
+      "description": "Toggle SnapSpec visual inspector on active tab"
+    }
+  }
+}
